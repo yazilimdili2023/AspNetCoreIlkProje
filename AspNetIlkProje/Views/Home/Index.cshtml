@@ -1,0 +1,42 @@
+﻿@* @model List<AspNetIlkProje.Models.Haber> *@
+@*   @model AspNetIlkProje.Models.HaberViewModel *@
+
+
+@*  @model List<AspNetIlkProje.Models.Haber> *@
+ @model AspNetIlkProje.Models.HaberViewModel
+
+
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    
+    @foreach (var item in Model.Haberler)
+    {
+        <b>@item.Baslik</b><br />
+      
+         @item.Icerik
+    
+
+    }
+    <span>-------------------------------------------------------------------------</span>
+
+    @foreach (var item in Model.Urunler)
+    {
+        <b>@item.Baslik</b>
+
+        <br />
+
+        @item.Icerik
+
+
+    }
+    @Model.ToplamHaber
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+    
+ 
